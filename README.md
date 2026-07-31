@@ -1,9 +1,9 @@
 Repositorio: kotlin-clase1-10ejercicios-Alejandro-Murillo
 
-Estudiante: ALEJANDRO MURILLO ZAPATA
+Estudiante: Santiago Moreno
 
 Información del Estudiante
-Nombre Completo: ALEJANDRO MURILLO ZAPATA
+Nombre Completo: Santiago Moreno Ortiz
 
 Tiempo Estimado de Desarrollo: 1 hora
 
